@@ -1,0 +1,47 @@
+.card {
+	width: inherit;
+	height: min-content;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	margin: 0.5em 0;
+	padding: 0.5rem;
+	border-radius: 4px;
+	background: white;
+	color: black;
+	transform: scale(0.90);
+	transition: transform 0.07s ease-in-out, box-shadow 0.07s ease-in-out;
+}
+
+.card:hover {
+    cursor: default;
+	transform: scale(1);
+	box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover .card-text h2 {
+	text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-text {
+	color: inherit;
+}
+
+.card-text h2 {
+	padding: 0.5rem;
+	width: inherit;
+	color: royalblue;
+	border-radius: 4px 0 0 0;
+	transition: text-shadow 0.15s ease-in-out;
+}
+
+.card-text p {
+	padding: 0.5em;
+}
+
+.card-map {
+	width: 150px; 
+	height: 150px;
+	border-radius: 4px
+}
+

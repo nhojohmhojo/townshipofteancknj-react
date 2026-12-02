@@ -1,0 +1,64 @@
+nav {
+  grid-area: nav;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .logo {
+  padding: 2rem;
+  background-color: royalblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+nav .logo:hover {
+  transform: rotate(12deg);
+}
+nav .logo h1 {
+  font-family: "Merriweather", serif;
+  font-size: 2rem;
+}
+nav .logo::before {
+  content: "The Township of";
+  font-family: "Alex Brush", cursive;
+  font-size: 1.5rem;
+  text-align: left;
+}
+nav .logo::after {
+  content: "NEW JERSEY";
+  font-family: "Brawler", serif;
+  text-align: right;
+}
+nav .nav-links li {
+  display: inline;
+  margin-left: 1em;
+}
+nav .nav-links li:hover a {
+  color: royalblue;
+}
+nav .nav-links li a {
+  color: rgba(65, 105, 225, 0.5);
+  text-decoration: none;
+  font-weight: 700;
+}
+nav .contact-btn {
+  padding: 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: rgba(65, 105, 225, 0.5);
+  color: white;
+  font-weight: 700;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.5);
+}
+nav .contact-btn:hover {
+  cursor: pointer;
+  background-color: royalblue;
+}
+nav .contact-btn:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+.nav-links li a.current-page {
+  color: royalblue;
+}

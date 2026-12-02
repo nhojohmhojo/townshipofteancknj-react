@@ -1,0 +1,32 @@
+.recycling-depot-container {
+    grid-area: main;
+    display: inline;
+	width: 100%;
+	border-radius: 4px;
+	background: white;
+    color: black;
+}
+
+.recycling-depot-container h1 {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    color: white;
+    border-radius: 4px 4px 0 0;
+}
+
+.recycling-depot {
+    height: calc(100% - 3.2rem);
+    padding: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    color: inherit;
+    font-size: 14px;
+}
+
+.recycling-depot p {
+    color: black;
+    margin: 1em;
+}
+
+.colored-containers span {
+    font-weight: bold;
+}

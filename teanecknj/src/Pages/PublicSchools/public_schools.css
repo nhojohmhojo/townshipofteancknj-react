@@ -1,0 +1,96 @@
+.public-schools {
+	grid-area: main;
+	background-color: rgba(65, 105, 225, 0.5);
+	border-radius: 0.25rem;
+}
+.public-schools h1 {
+	padding: 1rem;
+	background-color: royalblue;
+	color: white;
+	text-align: center;
+	border-radius: 0.25rem 0.25rem 0 0;
+}
+.public-schools table {
+	width: 100%;
+	margin: auto;
+}
+.public-schools table thead tr th {
+	padding: 0.5rem;
+	background-color: royalblue;
+	color: white;
+	border-radius: 0.25rem 0.25rem 0 0;
+}
+.public-schools table td {
+	padding: 1rem;
+	background-color: white;
+	color: royalblue;
+}
+.public-schools table td:hover {
+	background-color: royalblue;
+	color: white;
+}
+.public-schools table td:hover a {
+	color: white;
+}
+.public-schools table td a {
+	text-decoration: none;
+	color: royalblue;
+}
+
+.fdu-container {
+	background-color: rgba(65, 105, 225, 0.25);
+	border-radius: 0.25rem;
+}
+
+.fdu-container h1 {
+	padding: 1rem;
+	border-radius: 0;
+	background: royalblue;
+	color: white;
+	text-align: center;
+}
+.fdu-card {
+	display: flex;
+	flex-direction: column;
+	border-radius: 4px;
+	background: white;
+	transform: scale(0.9);
+	transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.fdu-card:hover {
+	box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.5);
+	transform: scale(0.95);
+}
+.card-banner {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 1rem 0 1.5rem 0;
+}
+.fdu-logo {
+	padding: 0.5em;
+	transform: translateX(25%);
+}
+.card-banner address {
+	padding: 0.5em;
+	color: royalblue;
+	font-size: 14px;
+	font-style: normal;
+	transform: translateX(50%);
+}
+.card-banner address a {
+	text-decoration: none;
+	color: #9D2235;
+}
+.card-banner address a:hover {
+	text-decoration: underline;
+}
+.map-container {
+	display: flex;
+	justify-content: center;
+	border-radius: 4px;
+}
+.map-container iframe {
+	border-radius: 4px;
+	height: 340px;
+}

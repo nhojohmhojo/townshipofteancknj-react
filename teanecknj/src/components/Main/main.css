@@ -1,0 +1,76 @@
+.home {
+  grid-area: main;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas: "local-news calendar-of-events";
+  gap: 0.5rem;
+}
+
+.local-news {
+  grid-area: local-news;
+  background-color: rgba(65, 105, 225, 0.5);
+  border-radius: 0.25rem;
+  height: fit-content;
+}
+.local-news h1 {
+  padding: 1rem;
+  background-color: rgb(65, 105, 225);
+  color: white;
+  border-radius: 0.25rem 0.25rem 0 0;
+  text-align: center;
+}
+.local-news button {
+  cursor: pointer;
+  float: left;
+  background-image: url("../../assets/images/Municipal\ Building.jpg");
+  padding: 4rem;
+  background-size: cover;
+  border: none;
+  border-radius: 0.25rem;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.5);
+  margin: 1rem;
+}
+.local-news button:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+.local-news p {
+  padding: 1rem;
+  line-height: 1.6;
+  color: white;
+}
+
+.calendar-of-events {
+  grid-area: calendar-of-events;
+  background-color: rgba(65, 105, 225, 0.5);
+  border-radius: 0.25rem;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+.calendar-of-events h1 {
+  padding: 1rem;
+  background-color: royalblue;
+  color: white;
+  border-radius: 0.25rem 0.25rem 0 0;
+  text-align: center;
+}
+.calendar-of-events table {
+  padding: 0.5rem;
+}
+.calendar-of-events table th {
+  background-color: royalblue;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 0.25rem 0.25rem 0 0;
+}
+.calendar-of-events table td {
+  font-family: "Just Another Hand", cursive;
+  background-color: white;
+  color: black;
+  font-size: 0.8rem;
+}
+.calendar-of-events table td:hover {
+  background-color: royalblue;
+  color: white;
+}

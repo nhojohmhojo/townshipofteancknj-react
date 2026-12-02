@@ -1,0 +1,16 @@
+.local-parks {
+	grid-area: main;
+	display: inline;
+	border-radius: 4px;
+	background: rgba(65, 105, 225, 0.5);
+    border-radius: 4px;
+}
+
+.local-parks h1 {
+	padding: 1rem;
+	border-radius: 4px 4px 0 0;
+	background: royalblue;
+	color: white;
+	text-align: center;
+}
+

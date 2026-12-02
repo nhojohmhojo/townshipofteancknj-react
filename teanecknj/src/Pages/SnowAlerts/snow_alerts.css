@@ -1,0 +1,153 @@
+.snow-alerts-container {
+    grid-area: main;
+    display: inline;
+	width: 100%;
+	border-radius: 4px;
+	background: white;
+    color: black;
+}
+
+.snow-alerts-container h1 {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    color: white;
+    border-radius: 4px 4px 0 0;
+}
+
+.snow-alerts {
+    padding: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    font-size: 14px;
+}
+
+.snow-alerts .updated {
+    width: -moz-fit-content;
+    width: fit-content;
+    margin: 1em 0;
+    padding: 0.25rem;
+    text-decoration: underline;
+    font-size: 24px;
+    background-color: rgb(255, 190, 68);
+}
+
+.snow-alerts p{
+    margin: 0;
+}
+    
+.firstHalf p {
+    margin: 1em 0;
+}
+
+.firstHalf .safety-tips {
+	text-decoration: underline;
+}
+
+.firstHalf .safety_tips-list {
+	margin: 0 0 1em 3em;
+}
+
+.snow-alerts hr {
+    height: 1px;
+    margin: 2.5em 0;
+    padding: 1px;
+    background: rgba(0, 0, 0, 0.25);
+    color: rgba(0, 0, 0, 0.25);
+    border: 0;
+    border-radius: 0;
+}
+
+.secondHalf {
+	margin-bottom: 8em;
+}
+
+.secondHalf h2 {
+	text-decoration: underline;
+	margin: 1em 0;
+}
+
+.secondHalf h3 {
+	margin-top: 3em;
+	text-decoration: underline;
+}
+
+.snow-alerts .secondHalf .SNOW_ICE_REMOVAL-REQUIREMENTS_REGULATIONS-list li {
+	list-style: none;
+	font-weight: 700;
+	
+	margin-top: 1em;
+	margin-bottom: 1em;
+}
+
+.FOR_MORE_INFORMATION_ORDINANCE_TIPS-list li {
+	list-style: none;
+    margin: 1em 0;
+}
+
+.Sec32-6-list li {
+	list-style: lower-alpha;
+    margin: 1em;
+    margin-left: 1em;
+}
+
+.Sec32-6-list li ul li {
+    list-style-type: none;
+    margin-left: 3em;
+}
+
+.ordinance-dictionary-list {
+	display: flex;
+    margin: 1em 0;
+    font-weight: 700;
+}
+
+.Sec32-6-list li::marker {
+	font-weight: bold;
+}
+
+.secondHalf .FAILURE_TO_COMPLY {
+	margin: 3em 0;
+}
+
+.secondHalf .snow_removal {
+    text-decoration: none;
+}
+
+.secondHalf .snow_removal-list li {
+	margin-left: 3em;
+    margin-bottom: 1em;
+}
+
+
+.secondHalf .please {
+	text-decoration: none;
+	margin: 1em 0;
+}
+
+.secondHalf .while {
+	text-decoration: none;
+	margin: 1em 0;
+}
+
+.secondHalf .These_streets_are {
+	text-decoration: none;
+	margin: 1em 0;
+}
+
+.secondHalf .These_streets_are-list li {
+	margin-left: 3em;
+	margin-bottom: 0.25em;
+}
+
+.secondHalf p {
+    margin: 1em 0;
+}
+
+.secondHalf .locations_of_Municipal_parking {
+	text-decoration: none;
+	margin: 1em 0 1em 0;
+}
+
+.secondHalf .locations_of_Municipal_parking-list li {
+	margin-left: 3em;
+    margin-bottom: 0.25em;
+}

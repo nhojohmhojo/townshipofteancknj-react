@@ -1,0 +1,6 @@
+.recycling-calendar {
+	grid-area: main;
+	display: inline;
+	width: 100%;
+	border-radius: 5px;
+}

@@ -1,0 +1,444 @@
+/* Modal background */
+
+.photoModal-bg {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    z-index: 1000;
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+
+/* Main modal */
+
+.photoModal-bg .photoModal {
+    position: relative;
+
+    width: min(90vw, 900px);
+    height: min(80vh, 650px);
+
+    background: lightgrey;
+    border-radius: 4px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+
+    overflow: hidden;
+}
+
+
+/* PhotoStack logo */
+
+.photoModal-bg .photoModal .photostack {
+    width: 15rem;
+    height: 7.5rem;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    object-fit: contain;
+    transition: width 0.2s ease, height 0.2s ease;
+}
+
+.photoModal-bg .photoModal .photostack:hover {
+    width: 15.75rem;
+    height: 7.875rem;
+}
+
+
+/* Image cards */
+
+.photoModal-bg .photoModal div {
+    position: absolute;
+
+    width: 40%;
+    height: 40%;
+
+    margin: auto;
+    border-radius: 4px;
+
+    z-index: 10;
+
+    transition: transform 0.5s ease, z-index 0.5s;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Image hover effect */
+
+.photoModal-bg .photoModal div:hover {
+    z-index: 20;
+    transform: scale(1.5) rotate(0deg) translate(-2rem, 1rem);
+}
+
+
+/* Image links */
+
+.photoModal-bg .photoModal div ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.photoModal-bg .photoModal div a {
+    position: absolute;
+    display: block;
+    cursor: pointer;
+}
+
+.photoModal-bg .photoModal div a:hover {
+    border: 3px solid #ffffff;
+}
+
+
+/* Individual clickable areas */
+
+#teaneck a {
+    top: 29.5%;
+    left: 15%;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+}
+
+#fdu a {
+    top: 30.5%;
+    right: 0;
+    width: 2.68rem;
+    height: 2.68rem;
+    border-radius: 50%;
+}
+
+#municipal a {
+    bottom: 15%;
+    right: 32%;
+    width: 4rem;
+    height: 5rem;
+}
+
+#armory a {
+    bottom: 10%;
+    right: 32%;
+    width: 5.5rem;
+    height: 4.5rem;
+}
+
+#fireHouse2 a {
+    bottom: 7%;
+    left: 31.5%;
+    width: 4.7rem;
+    height: 5rem;
+    border-radius: 3rem 3rem 0 0;
+}
+
+#fireHouse3 a {
+    bottom: 29%;
+    right: 18%;
+    width: 4.5rem;
+    height: 4.5rem;
+}
+
+#fireHouse4 a {
+    bottom: 35%;
+    right: 35%;
+    width: 4.5rem;
+    height: 3rem;
+    border-radius: 0 0 0 2rem;
+}
+
+#voteePark a {
+    bottom: 50%;
+    right: 35%;
+    width: 5.5rem;
+    height: 2.5rem;
+}
+
+#pipe1 a {
+    top: 28%;
+    left: 15%;
+    width: 1rem;
+    height: 2.5rem;
+    border-radius: 50%;
+}
+
+#pipe2 a {
+    top: 29%;
+    left: 22%;
+    width: 1.5rem;
+    height: 2.7rem;
+    border-radius: 50%;
+}
+
+#pipe3 a {
+    top: 26%;
+    left: 33%;
+    width: 1.7rem;
+    height: 3.5rem;
+    border-radius: 50%;
+}
+
+#pipe4 a {
+    top: 28%;
+    left: 46%;
+    width: 2.5rem;
+    height: 3.8rem;
+    border-radius: 50%;
+}
+
+#pipe5 a {
+    top: 27%;
+    right: 10%;
+    width: 4rem;
+    height: 4.5rem;
+    border-radius: 50%;
+}
+
+
+/* Individual image backgrounds */
+
+.photoModal-bg .photoModal .img1 {
+    background-image: url("../../assets/images/Welcome_to_Teaneck_banner.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 10rem;
+
+    transform: rotate(10deg);
+}
+
+.photoModal-bg .photoModal .img2 {
+    background-image: url("../../assets/images/Municipal Building.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 12rem;
+
+    transform: rotate(-10deg);
+}
+
+.photoModal-bg .photoModal .img3 {
+    background-image: url("../../assets/images/Teaneck_armory.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 14rem;
+
+    transform: rotate(10deg);
+}
+
+.photoModal-bg .photoModal .img4 {
+    background-image: url("../../assets/images/Fire_Station_2.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 16rem;
+
+    transform: rotate(-10deg);
+}
+
+.photoModal-bg .photoModal .img5 {
+    background-image: url("../../assets/images/Fire_Station_3.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 18rem;
+
+    transform: rotate(10deg);
+}
+
+.photoModal-bg .photoModal .img6 {
+    background-image: url("../../assets/images/Fire_Station_4.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 20rem;
+
+    transform: rotate(-10deg);
+}
+
+.photoModal-bg .photoModal .img7 {
+    background-image: url("../../assets/images/votee_park_band_shell.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 22rem;
+
+    transform: rotate(10deg);
+}
+
+.photoModal-bg .photoModal .img8 {
+    background-image: url("../../assets/images/Nature_perserve.jpg");
+    background-size: cover;
+    background-position: center;
+
+    top: 10rem;
+    left: 24rem;
+
+    transform: rotate(-10deg);
+}
+
+
+/* Close button */
+
+.photoModal-bg .photoModal .photoModal-close {
+    cursor: pointer;
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    z-index: 100;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    border: none;
+    background: transparent;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    color: rgba(65, 105, 225, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: color 0.2s ease;
+}
+
+.photoModal-bg .photoModal .photoModal-close:hover {
+    color: royalblue;
+}
+
+
+/* Responsive layout */
+
+@media screen and (max-width: 768px) {
+
+    .photoModal-bg .photoModal {
+        width: 95vw;
+        height: 85vh;
+    }
+
+    .photoModal-bg .photoModal .photostack {
+        width: 12rem;
+        height: 6rem;
+    }
+
+    .photoModal-bg .photoModal div {
+        width: 35%;
+        height: 30%;
+    }
+
+    .photoModal-bg .photoModal .img1 {
+        top: 9rem;
+        left: 5%;
+    }
+
+    .photoModal-bg .photoModal .img2 {
+        top: 9rem;
+        left: 15%;
+    }
+
+    .photoModal-bg .photoModal .img3 {
+        top: 9rem;
+        left: 25%;
+    }
+
+    .photoModal-bg .photoModal .img4 {
+        top: 9rem;
+        left: 35%;
+    }
+
+    .photoModal-bg .photoModal .img5 {
+        top: 9rem;
+        left: 45%;
+    }
+
+    .photoModal-bg .photoModal .img6 {
+        top: 9rem;
+        left: 55%;
+    }
+
+    .photoModal-bg .photoModal .img7 {
+        top: 9rem;
+        left: 65%;
+    }
+
+    .photoModal-bg .photoModal .img8 {
+        top: 9rem;
+        left: 75%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .photoModal-bg .photoModal {
+        width: 95vw;
+        height: 85vh;
+    }
+
+    .photoModal-bg .photoModal div {
+        width: 55%;
+        height: 25%;
+    }
+
+    .photoModal-bg .photoModal div:hover {
+        transform: scale(1.15) rotate(0deg);
+    }
+
+    .photoModal-bg .photoModal .img1,
+    .photoModal-bg .photoModal .img3,
+    .photoModal-bg .photoModal .img5,
+    .photoModal-bg .photoModal .img7 {
+        left: 10%;
+    }
+
+    .photoModal-bg .photoModal .img2,
+    .photoModal-bg .photoModal .img4,
+    .photoModal-bg .photoModal .img6,
+    .photoModal-bg .photoModal .img8 {
+        left: 35%;
+    }
+
+    .photoModal-bg .photoModal .img1,
+    .photoModal-bg .photoModal .img2 {
+        top: 8rem;
+    }
+
+    .photoModal-bg .photoModal .img3,
+    .photoModal-bg .photoModal .img4 {
+        top: 11rem;
+    }
+
+    .photoModal-bg .photoModal .img5,
+    .photoModal-bg .photoModal .img6 {
+        top: 14rem;
+    }
+
+    .photoModal-bg .photoModal .img7,
+    .photoModal-bg .photoModal .img8 {
+        top: 17rem;
+    }
+}

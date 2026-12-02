@@ -1,0 +1,79 @@
+.rules-and-regulations-container {
+    grid-area: main;
+	width: 100%;
+    display: inline;
+	border-radius: 4px;
+	background: white;
+    color: black;
+}
+
+.rules-and-regulations-container h1 {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    color: white;
+    border-radius: 4px 4px 0 0;
+}
+
+.rules-and-regulations {
+    padding: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    font-size: 14px;
+}
+
+.rules-and-regulations p {
+    margin: 1em 0;
+}
+
+.rules-and-regulations h3 {
+    text-decoration: underline;
+    margin-top: 1em;
+}
+
+.recycling-containers-list li {
+    margin: 1em;
+}
+
+.please-use-blue-issued-cans {
+    margin-bottom: 1em;
+}
+
+.paper-list li {
+    list-style: none;
+    margin: 1em 0;
+}
+
+.please-use-yellow-issued-cans {
+    text-decoration: none;
+    margin-bottom: 1em;
+}
+
+.no-plastic-bags {
+    margin-bottom: 1em;
+}
+
+.please-rinse {
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.commingled_recyclables-heading li{
+    display: inline;
+    font-weight: bold;
+}
+
+.commingled_recyclables {
+    text-decoration: underline;
+}
+
+.commingled_recyclables-list {
+    list-style: none;
+}
+
+section p span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.items-tvs-radios-wooden-cabinets {
+    font-weight: bold;
+}
