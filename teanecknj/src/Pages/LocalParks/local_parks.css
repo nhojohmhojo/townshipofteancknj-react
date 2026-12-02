@@ -14,3 +14,13 @@
 	text-align: center;
 }
 
+.to-top {
+	display: block;
+	margin-top: 1rem;
+	text-align: center;
+	color: white;
+	background: royalblue;
+	padding: 0.5rem 1rem;
+	border-radius: 0.25rem;
+	text-decoration: none;
+}
