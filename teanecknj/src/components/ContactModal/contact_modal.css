@@ -52,6 +52,10 @@
 	outline: none;
 }
 
+.modal-bg .modal input:hover {
+	background-color: lightgrey;
+}
+
 .modal-bg .modal input:active {
 	background: rgba(211, 211, 211, 0.5);
 }
@@ -63,6 +67,10 @@
 	border-radius: 4px;
 	box-shadow: inset 0px 1px 4px rgba(0, 0, 0, 0.5);
 	outline: none;
+}
+
+.modal-bg .modal textarea:hover {
+	background-color: lightgrey;
 }
 
 .modal-bg .modal textarea:active {
